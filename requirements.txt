@@ -1,0 +1,12 @@
+langchain
+langgraph
+langchain-community
+langchain-google-genai
+langchain-groq
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+pypdf
+mcp
+langchain-mcp-adapters
+python-dotenv

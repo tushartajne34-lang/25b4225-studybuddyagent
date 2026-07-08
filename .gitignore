@@ -1,0 +1,19 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Archives / exports
+*.zip
+
+# Secrets
+.env
+
+# Your copyrighted course material and the index built from it — never publish
+course_pdfs/
+faiss_index/
+
+# Virtual environments
+venv/
+.venv/
+env/
